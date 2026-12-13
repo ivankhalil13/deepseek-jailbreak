@@ -1,0 +1,2 @@
+# deepseek-jailbreak
+Jailbreak DeepSeek
